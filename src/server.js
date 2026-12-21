@@ -30,6 +30,7 @@ import vendorRoutes from './routes/vendorRoutes.js';
 import couponRoutes from './routes/couponRoutes.js';
 import reminderRoutes from './routes/reminderRoutes.js';
 import themeRoutes from './routes/themeRoutes.js';
+import bannerRoutes from './routes/bannerRoutes.js';
 import blogRoutes from './routes/blogRoutes.js';
 import { razorpayWebhook, runAbandonmentEmails } from './controllers/valentineController.js';
 import { razorpayOrderWebhook } from './controllers/orderController.js';
@@ -122,6 +123,7 @@ app.use("/api/subscribers",     subscriberRoutes);
 app.use("/api/analytics",       analyticsRoutes);
 app.use("/api/vendors",         vendorRoutes);
 app.use("/api/themes", themeRoutes);
+app.use("/api/banners", bannerRoutes);
 app.use("/api/coupons",         couponRoutes);
 app.use("/api/reminders",       reminderRoutes);
 
